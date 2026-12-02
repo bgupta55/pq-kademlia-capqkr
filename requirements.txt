@@ -1,0 +1,9 @@
+# Core (network experiments + figures) — no liboqs needed; crypto_bench.json is bundled
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+
+# Cryptographic benchmarking only (regenerating crypto_bench.json)
+# Requires a system build of liboqs >= 0.15.0 (see README).
+liboqs-python>=0.10.0
+cryptography>=42.0

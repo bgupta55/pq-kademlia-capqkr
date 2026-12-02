@@ -1,0 +1,374 @@
+{
+  "frag": {
+    "Classic": {
+      "576": {
+        "find_node_resp": 845,
+        "find_node_frags": 2,
+        "store_bytes": 443,
+        "store_frags": 1
+      },
+      "1280": {
+        "find_node_resp": 845,
+        "find_node_frags": 1,
+        "store_bytes": 443,
+        "store_frags": 1
+      },
+      "1400": {
+        "find_node_resp": 845,
+        "find_node_frags": 1,
+        "store_bytes": 443,
+        "store_frags": 1
+      },
+      "1500": {
+        "find_node_resp": 845,
+        "find_node_frags": 1,
+        "store_bytes": 443,
+        "store_frags": 1
+      },
+      "9000": {
+        "find_node_resp": 845,
+        "find_node_frags": 1,
+        "store_bytes": 443,
+        "store_frags": 1
+      }
+    },
+    "PQ-L1-fast": {
+      "576": {
+        "find_node_resp": 1548,
+        "find_node_frags": 3,
+        "store_bytes": 4040,
+        "store_frags": 8
+      },
+      "1280": {
+        "find_node_resp": 1548,
+        "find_node_frags": 2,
+        "store_bytes": 4040,
+        "store_frags": 4
+      },
+      "1400": {
+        "find_node_resp": 1548,
+        "find_node_frags": 2,
+        "store_bytes": 4040,
+        "store_frags": 3
+      },
+      "1500": {
+        "find_node_resp": 1548,
+        "find_node_frags": 2,
+        "store_bytes": 4040,
+        "store_frags": 3
+      },
+      "9000": {
+        "find_node_resp": 1548,
+        "find_node_frags": 1,
+        "store_bytes": 4040,
+        "store_frags": 1
+      }
+    },
+    "PQ-L1-compact": {
+      "576": {
+        "find_node_resp": 1548,
+        "find_node_frags": 3,
+        "store_bytes": 1859,
+        "store_frags": 4
+      },
+      "1280": {
+        "find_node_resp": 1548,
+        "find_node_frags": 2,
+        "store_bytes": 1859,
+        "store_frags": 2
+      },
+      "1400": {
+        "find_node_resp": 1548,
+        "find_node_frags": 2,
+        "store_bytes": 1859,
+        "store_frags": 2
+      },
+      "1500": {
+        "find_node_resp": 1548,
+        "find_node_frags": 2,
+        "store_bytes": 1859,
+        "store_frags": 2
+      },
+      "9000": {
+        "find_node_resp": 1548,
+        "find_node_frags": 1,
+        "store_bytes": 1859,
+        "store_frags": 1
+      }
+    },
+    "PQ-L3": {
+      "576": {
+        "find_node_resp": 1868,
+        "find_node_frags": 4,
+        "store_bytes": 5569,
+        "store_frags": 10
+      },
+      "1280": {
+        "find_node_resp": 1868,
+        "find_node_frags": 2,
+        "store_bytes": 5569,
+        "store_frags": 5
+      },
+      "1400": {
+        "find_node_resp": 1868,
+        "find_node_frags": 2,
+        "store_bytes": 5569,
+        "store_frags": 4
+      },
+      "1500": {
+        "find_node_resp": 1868,
+        "find_node_frags": 2,
+        "store_bytes": 5569,
+        "store_frags": 4
+      },
+      "9000": {
+        "find_node_resp": 1868,
+        "find_node_frags": 1,
+        "store_bytes": 5569,
+        "store_frags": 1
+      }
+    },
+    "PQ-L5": {
+      "576": {
+        "find_node_resp": 2348,
+        "find_node_frags": 5,
+        "store_bytes": 5569,
+        "store_frags": 10
+      },
+      "1280": {
+        "find_node_resp": 2348,
+        "find_node_frags": 2,
+        "store_bytes": 5569,
+        "store_frags": 5
+      },
+      "1400": {
+        "find_node_resp": 2348,
+        "find_node_frags": 2,
+        "store_bytes": 5569,
+        "store_frags": 4
+      },
+      "1500": {
+        "find_node_resp": 2348,
+        "find_node_frags": 2,
+        "store_bytes": 5569,
+        "store_frags": 4
+      },
+      "9000": {
+        "find_node_resp": 2348,
+        "find_node_frags": 1,
+        "store_bytes": 5569,
+        "store_frags": 1
+      }
+    },
+    "PQ-L1-hash": {
+      "576": {
+        "find_node_resp": 1548,
+        "find_node_frags": 3,
+        "store_bytes": 8196,
+        "store_frags": 15
+      },
+      "1280": {
+        "find_node_resp": 1548,
+        "find_node_frags": 2,
+        "store_bytes": 8196,
+        "store_frags": 7
+      },
+      "1400": {
+        "find_node_resp": 1548,
+        "find_node_frags": 2,
+        "store_bytes": 8196,
+        "store_frags": 6
+      },
+      "1500": {
+        "find_node_resp": 1548,
+        "find_node_frags": 2,
+        "store_bytes": 8196,
+        "store_frags": 6
+      },
+      "9000": {
+        "find_node_resp": 1548,
+        "find_node_frags": 1,
+        "store_bytes": 8196,
+        "store_frags": 1
+      }
+    }
+  },
+  "goodput": {
+    "Classic": {
+      "0.0": {
+        "frags": 1,
+        "deliver_prob": 1.0,
+        "exp_transmissions": 1.0
+      },
+      "0.01": {
+        "frags": 1,
+        "deliver_prob": 0.99,
+        "exp_transmissions": 1.0101010101010102
+      },
+      "0.05": {
+        "frags": 1,
+        "deliver_prob": 0.95,
+        "exp_transmissions": 1.0526315789473684
+      },
+      "0.1": {
+        "frags": 1,
+        "deliver_prob": 0.9,
+        "exp_transmissions": 1.1111111111111112
+      },
+      "0.2": {
+        "frags": 1,
+        "deliver_prob": 0.8,
+        "exp_transmissions": 1.25
+      }
+    },
+    "PQ-L1-fast": {
+      "0.0": {
+        "frags": 3,
+        "deliver_prob": 1.0,
+        "exp_transmissions": 1.0
+      },
+      "0.01": {
+        "frags": 3,
+        "deliver_prob": 0.970299,
+        "exp_transmissions": 1.0306101521283646
+      },
+      "0.05": {
+        "frags": 3,
+        "deliver_prob": 0.8573749999999999,
+        "exp_transmissions": 1.1663507799970843
+      },
+      "0.1": {
+        "frags": 3,
+        "deliver_prob": 0.7290000000000001,
+        "exp_transmissions": 1.371742112482853
+      },
+      "0.2": {
+        "frags": 3,
+        "deliver_prob": 0.5120000000000001,
+        "exp_transmissions": 1.9531249999999996
+      }
+    },
+    "PQ-L1-compact": {
+      "0.0": {
+        "frags": 2,
+        "deliver_prob": 1.0,
+        "exp_transmissions": 1.0
+      },
+      "0.01": {
+        "frags": 2,
+        "deliver_prob": 0.9801,
+        "exp_transmissions": 1.0203040506070808
+      },
+      "0.05": {
+        "frags": 2,
+        "deliver_prob": 0.9025,
+        "exp_transmissions": 1.10803324099723
+      },
+      "0.1": {
+        "frags": 2,
+        "deliver_prob": 0.81,
+        "exp_transmissions": 1.2345679012345678
+      },
+      "0.2": {
+        "frags": 2,
+        "deliver_prob": 0.6400000000000001,
+        "exp_transmissions": 1.5624999999999998
+      }
+    },
+    "PQ-L3": {
+      "0.0": {
+        "frags": 4,
+        "deliver_prob": 1.0,
+        "exp_transmissions": 1.0
+      },
+      "0.01": {
+        "frags": 4,
+        "deliver_prob": 0.96059601,
+        "exp_transmissions": 1.041020355685217
+      },
+      "0.05": {
+        "frags": 4,
+        "deliver_prob": 0.8145062499999999,
+        "exp_transmissions": 1.2277376631548256
+      },
+      "0.1": {
+        "frags": 4,
+        "deliver_prob": 0.6561,
+        "exp_transmissions": 1.5241579027587258
+      },
+      "0.2": {
+        "frags": 4,
+        "deliver_prob": 0.4096000000000001,
+        "exp_transmissions": 2.4414062499999996
+      }
+    },
+    "PQ-L5": {
+      "0.0": {
+        "frags": 4,
+        "deliver_prob": 1.0,
+        "exp_transmissions": 1.0
+      },
+      "0.01": {
+        "frags": 4,
+        "deliver_prob": 0.96059601,
+        "exp_transmissions": 1.041020355685217
+      },
+      "0.05": {
+        "frags": 4,
+        "deliver_prob": 0.8145062499999999,
+        "exp_transmissions": 1.2277376631548256
+      },
+      "0.1": {
+        "frags": 4,
+        "deliver_prob": 0.6561,
+        "exp_transmissions": 1.5241579027587258
+      },
+      "0.2": {
+        "frags": 4,
+        "deliver_prob": 0.4096000000000001,
+        "exp_transmissions": 2.4414062499999996
+      }
+    },
+    "PQ-L1-hash": {
+      "0.0": {
+        "frags": 6,
+        "deliver_prob": 1.0,
+        "exp_transmissions": 1.0
+      },
+      "0.01": {
+        "frags": 6,
+        "deliver_prob": 0.941480149401,
+        "exp_transmissions": 1.0621572856700507
+      },
+      "0.05": {
+        "frags": 6,
+        "deliver_prob": 0.7350918906249998,
+        "exp_transmissions": 1.360374141999807
+      },
+      "0.1": {
+        "frags": 6,
+        "deliver_prob": 0.531441,
+        "exp_transmissions": 1.8816764231589205
+      },
+      "0.2": {
+        "frags": 6,
+        "deliver_prob": 0.2621440000000001,
+        "exp_transmissions": 3.8146972656249987
+      }
+    }
+  },
+  "mtus": [
+    576,
+    1280,
+    1400,
+    1500,
+    9000
+  ],
+  "losses": [
+    0.0,
+    0.01,
+    0.05,
+    0.1,
+    0.2
+  ]
+}

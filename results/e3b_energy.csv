@@ -1,0 +1,6 @@
+static_pair,static_mJ,adaptive_mJ,adaptive_savings_pct
+PQ-L1-compact,53.409,31.936,40.2
+PQ-L1-fast,31.936,31.936,0.0
+PQ-L3,45.411,31.936,29.7
+PQ-L5-compact,135.019,31.936,76.3
+PQ-L5,50.610,31.936,36.9

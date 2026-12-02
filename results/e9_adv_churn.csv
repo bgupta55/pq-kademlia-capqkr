@@ -1,0 +1,6 @@
+policy,min_avail,repair_MB,crypto_ms,recovered_frac,recovery_s
+NONE,0.0920,0.00,47,0.00,None
+LAZY,0.8560,30.85,278,0.00,None
+CAPQKR,1.0000,47.42,402,1.00,10.0
+EAGER,1.0000,86.58,696,1.00,10.0
+PROACTIVE,1.0000,97.18,776,1.00,10.0

@@ -1,0 +1,30 @@
+{
+  "rows": [
+    [
+      "Classical Kademlia",
+      "+0.0",
+      "1.00",
+      "1"
+    ],
+    [
+      "PQ-Kademlia (ML-DSA-44)",
+      "+0.7",
+      "2.95",
+      "1"
+    ],
+    [
+      "PQ-Kademlia (Falcon-512)",
+      "+0.3",
+      "2.61",
+      "381"
+    ],
+    [
+      "PQ-Kademlia (ML-KEM-1024/ML-DSA-65)",
+      "+1.2",
+      "4.70",
+      "2"
+    ]
+  ],
+  "base_latency_ms": 93.92257251364363,
+  "base_bytes": 6497.8279999999995
+}

@@ -1,0 +1,76 @@
+{
+  "columns": [
+    "overlay_DHT",
+    "pq_secure",
+    "churn_aware_keymgmt",
+    "adaptive_cipher",
+    "formal_analysis",
+    "measured_pqc_costs"
+  ],
+  "matrix": {
+    "Kademlia (2002)": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "S/Kademlia (2007)": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "Castro et al. (2002)": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "KEMTLS (2020)": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "PQ-TLS1.3 (2020)": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "PQ-DNSSEC (2020)": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "PQ-SUCI/6G (2022)": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "This work (PQ-Kademlia)": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  }
+}

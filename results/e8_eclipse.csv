@@ -1,0 +1,5 @@
+sig,identities_needed,keygen_ms,wallclock_s_1core,energy_J_modeled
+ECDSA-P256,2380,0.0182,0.0,0.02
+ML-DSA-44,2380,0.0192,0.0,0.02
+Falcon-512,2380,6.9311,16.5,8.25
+Falcon-1024,2380,19.5541,46.5,23.26

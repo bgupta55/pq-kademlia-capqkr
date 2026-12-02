@@ -1,0 +1,132 @@
+{
+  "all_pass": true,
+  "checks": [
+    {
+      "claim": "Lemma 1: XOR metric preserved at 256-bit IDs",
+      "type": "Proven+Measured",
+      "lookup_correct": "300/300",
+      "identity": true,
+      "symmetry": true,
+      "pass": true
+    },
+    {
+      "claim": "Proposition 1: P(avail)=1-(1-a)^k",
+      "type": "Proven+Measured",
+      "analytic": 0.99993439,
+      "empirical": 1.0,
+      "abs_err": 6.561000000004924e-05,
+      "pass": true
+    },
+    {
+      "claim": "Theorem 1: T_lookup(A)=h(n)*rho_A => overhead=rho_A/rho_0",
+      "type": "Proven",
+      "base_per_hop_ms": 30.24844050001349,
+      "per_cipher": {
+        "ML-KEM-512": {
+          "per_hop_ms": 30.267175499998356,
+          "ratio_vs_ecdh": 1.0006193707733415,
+          "resp_bytes": 1548,
+          "frags": 2
+        },
+        "ML-KEM-768": {
+          "per_hop_ms": 30.325577500032924,
+          "ratio_vs_ecdh": 1.0025501149396248,
+          "resp_bytes": 1868,
+          "frags": 2
+        },
+        "ML-KEM-1024": {
+          "per_hop_ms": 30.408980500035693,
+          "ratio_vs_ecdh": 1.0053073810539797,
+          "resp_bytes": 2348,
+          "frags": 2
+        }
+      },
+      "pass": true
+    },
+    {
+      "claim": "Theorem 2: CA-PQKR recovers in <=1 window with work <= EAGER",
+      "type": "Proven+Measured",
+      "policies": {
+        "NONE": {
+          "recovery_s": null,
+          "min_avail": 0.942,
+          "repair_ops": 0
+        },
+        "EAGER": {
+          "recovery_s": 10.0,
+          "min_avail": 1.0,
+          "repair_ops": 3224
+        },
+        "CAPQKR": {
+          "recovery_s": 10.0,
+          "min_avail": 1.0,
+          "repair_ops": 2198
+        }
+      },
+      "pass": true
+    },
+    {
+      "claim": "Theorem 3: enumeration is exact; cost convex in weights",
+      "type": "Proven",
+      "selected": "PQ-L1-compact",
+      "exact": true,
+      "convex_check": true,
+      "pass": true
+    },
+    {
+      "claim": "Proposition 2: FIND_NODE fragment count closed form",
+      "type": "Proven",
+      "rows": {
+        "ML-KEM-512@576": {
+          "closed": 3,
+          "empirical": 3
+        },
+        "ML-KEM-512@1400": {
+          "closed": 2,
+          "empirical": 2
+        },
+        "ML-KEM-512@9000": {
+          "closed": 1,
+          "empirical": 1
+        },
+        "ML-KEM-768@576": {
+          "closed": 4,
+          "empirical": 4
+        },
+        "ML-KEM-768@1400": {
+          "closed": 2,
+          "empirical": 2
+        },
+        "ML-KEM-768@9000": {
+          "closed": 1,
+          "empirical": 1
+        },
+        "ML-KEM-1024@576": {
+          "closed": 5,
+          "empirical": 5
+        },
+        "ML-KEM-1024@1400": {
+          "closed": 2,
+          "empirical": 2
+        },
+        "ML-KEM-1024@9000": {
+          "closed": 1,
+          "empirical": 1
+        },
+        "ECDH-P256@576": {
+          "closed": 2,
+          "empirical": 2
+        },
+        "ECDH-P256@1400": {
+          "closed": 1,
+          "empirical": 1
+        },
+        "ECDH-P256@9000": {
+          "closed": 1,
+          "empirical": 1
+        }
+      },
+      "pass": true
+    }
+  ]
+}

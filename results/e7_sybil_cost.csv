@@ -1,0 +1,6 @@
+sig,keygen_ms,identities_per_s_per_core
+ECDSA-P256,0.0182,54922.4
+ML-DSA-44,0.0192,52082.0
+Falcon-512,6.9311,144.3
+Falcon-1024,19.5541,51.1
+ML-DSA-65,0.0310,32250.8

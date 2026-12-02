@@ -1,0 +1,17 @@
+{
+  "1": {
+    "IoT": "PQ-L1-fast",
+    "Edge": "PQ-L1-fast",
+    "Server": "PQ-L1-fast"
+  },
+  "3": {
+    "IoT": "PQ-L3",
+    "Edge": "PQ-L3",
+    "Server": "PQ-L3"
+  },
+  "5": {
+    "IoT": "INFEASIBLE",
+    "Edge": "PQ-L5-compact",
+    "Server": "PQ-L5-compact"
+  }
+}

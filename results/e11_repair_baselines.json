@@ -1,0 +1,22 @@
+{
+  "NONE": {
+    "min_avail": 0.8196,
+    "repair_MB": 0.0
+  },
+  "LAZY": {
+    "min_avail": 0.9468,
+    "repair_MB": 3.201198
+  },
+  "CAPQKR": {
+    "min_avail": 1.0,
+    "repair_MB": 5.4279082
+  },
+  "EAGER": {
+    "min_avail": 1.0,
+    "repair_MB": 11.845176200000001
+  },
+  "PROACTIVE": {
+    "min_avail": 1.0,
+    "repair_MB": 14.1659518
+  }
+}

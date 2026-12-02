@@ -1,0 +1,10 @@
+S_req,profile,selected
+1,IoT,PQ-L1-fast
+1,Edge,PQ-L1-fast
+1,Server,PQ-L1-fast
+3,IoT,PQ-L3
+3,Edge,PQ-L3
+3,Server,PQ-L3
+5,IoT,INFEASIBLE
+5,Edge,PQ-L5-compact
+5,Server,PQ-L5-compact

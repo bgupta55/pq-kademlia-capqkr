@@ -1,0 +1,5 @@
+pair,query_B,response_B,amp_factor,amp_with_return_path
+Classic,117,845,7.22,0.44
+PQ-L1-fast,852,1548,1.82,0.06
+PQ-L3,1236,1868,1.51,0.04
+PQ-L5,1620,2348,1.45,0.03

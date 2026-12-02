@@ -1,0 +1,111 @@
+{
+  "cpu_factors": [
+    0.02,
+    0.05,
+    0.1,
+    0.2,
+    0.4,
+    0.7,
+    1.0
+  ],
+  "bw_bps": [
+    50000.0,
+    250000.0,
+    1000000.0,
+    10000000.0,
+    100000000.0,
+    1000000000.0
+  ],
+  "label_grid": [
+    [
+      "PQ-L1-fast",
+      "PQ-L1-fast",
+      "PQ-L1-fast",
+      "PQ-L1-fast",
+      "PQ-L1-fast",
+      "PQ-L1-fast"
+    ],
+    [
+      "PQ-L1-fast",
+      "PQ-L1-fast",
+      "PQ-L1-fast",
+      "PQ-L1-fast",
+      "PQ-L1-fast",
+      "PQ-L1-fast"
+    ],
+    [
+      "PQ-L1-fast",
+      "PQ-L1-fast",
+      "PQ-L1-fast",
+      "PQ-L1-fast",
+      "PQ-L1-fast",
+      "PQ-L1-fast"
+    ],
+    [
+      "PQ-L1-compact",
+      "PQ-L1-compact",
+      "PQ-L1-compact",
+      "PQ-L1-fast",
+      "PQ-L1-fast",
+      "PQ-L1-fast"
+    ],
+    [
+      "PQ-L1-compact",
+      "PQ-L1-compact",
+      "PQ-L1-compact",
+      "PQ-L1-fast",
+      "PQ-L1-fast",
+      "PQ-L1-fast"
+    ],
+    [
+      "PQ-L1-compact",
+      "PQ-L1-compact",
+      "PQ-L1-compact",
+      "PQ-L1-fast",
+      "PQ-L1-fast",
+      "PQ-L1-fast"
+    ],
+    [
+      "PQ-L1-compact",
+      "PQ-L1-compact",
+      "PQ-L1-compact",
+      "PQ-L1-fast",
+      "PQ-L1-fast",
+      "PQ-L1-fast"
+    ]
+  ],
+  "labels_order": [
+    "PQ-L1-compact",
+    "PQ-L1-fast",
+    "PQ-L1-hash",
+    "PQ-L3",
+    "PQ-L5-compact",
+    "PQ-L5",
+    "Classic"
+  ],
+  "energy": {
+    "mix": [
+      [
+        "IoT",
+        0.4
+      ],
+      [
+        "Edge",
+        0.4
+      ],
+      [
+        "Server",
+        0.2
+      ]
+    ],
+    "lam": 2.0,
+    "adaptive_mJ": 31.935862499917036,
+    "static_mJ": {
+      "PQ-L1-compact": 53.4091299999887,
+      "PQ-L1-fast": 31.935862499917036,
+      "PQ-L3": 45.41141500016092,
+      "PQ-L5-compact": 135.01942250014787,
+      "PQ-L5": 50.610202500096584
+    }
+  }
+}

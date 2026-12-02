@@ -1,0 +1,42 @@
+{
+  "summary": {
+    "NONE": {
+      "min_avail": 0.092,
+      "repair_MB": 0.0,
+      "crypto_ms": 47.047625146357554,
+      "recovered_frac": 0.0,
+      "recovery_s": null
+    },
+    "LAZY": {
+      "min_avail": 0.856,
+      "repair_MB": 30.85348,
+      "crypto_ms": 277.9086373610937,
+      "recovered_frac": 0.0,
+      "recovery_s": null
+    },
+    "CAPQKR": {
+      "min_avail": 1.0,
+      "repair_MB": 47.42152,
+      "crypto_ms": 402.3591404638675,
+      "recovered_frac": 1.0,
+      "recovery_s": 10.0
+    },
+    "EAGER": {
+      "min_avail": 1.0,
+      "repair_MB": 86.58393333333333,
+      "crypto_ms": 696.3906616462339,
+      "recovered_frac": 1.0,
+      "recovery_s": 10.0
+    },
+    "PROACTIVE": {
+      "min_avail": 1.0,
+      "repair_MB": 97.1822,
+      "crypto_ms": 775.7700122721284,
+      "recovered_frac": 1.0,
+      "recovery_s": 10.0
+    }
+  },
+  "churn": "10x (mean session 180s)",
+  "burst": 0.5,
+  "sig": "ML-DSA-44"
+}

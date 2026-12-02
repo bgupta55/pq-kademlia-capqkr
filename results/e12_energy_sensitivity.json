@@ -1,0 +1,6 @@
+{
+  "grid_win": 22,
+  "grid_total": 25,
+  "worst_case_saving_pct": -16.234184439658623,
+  "note": "saving here is vs the BEST static suite (conservative); positive worst case means adaptive never loses to the best fixed choice"
+}
