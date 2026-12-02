@@ -10,8 +10,6 @@ adaptive cipher-selection optimizer.
 > linear proxy, not measurements. SLH-DSA (SPHINCS+) uses FIPS-205 parameter
 > sizes only; its timing is not measured.
 
-No credentials, API keys, personal paths or external services are used anywhere.
-
 ## Layout
 
 | Path | Content |
